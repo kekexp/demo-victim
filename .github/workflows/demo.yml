@@ -6,6 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: kekexp/demo-action@v1
+      - uses: kekexp/demo-action@e32df926b118078cc72fa077b6e7eb7721b63469
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
